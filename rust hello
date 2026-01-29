@@ -1,0 +1,9 @@
+cargo new hello_world
+
+cd hello_world
+code .
+
+src\
+    main.rs
+.gitignore
+Cargo.toml
